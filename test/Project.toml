@@ -26,7 +26,7 @@ Pkg = "<0.0.1, 1"
 Polyhedra = "0.6 - 0.9"
 ReachabilityAnalysis = "0.22 - 0.33"
 TaylorIntegration = "0.15 - 0.18"
-TaylorModels = "0.7 - 0.11"
+TaylorModels = "0.7 - 0.13"
 Test = "<0.0.1, 1"
 
 [extras]
